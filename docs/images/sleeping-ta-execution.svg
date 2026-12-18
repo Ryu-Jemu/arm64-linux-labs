@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 345" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
+  <rect width="860" height="345" rx="12" fill="#0F172A" stroke="#334155"/>
+  <circle cx="24" cy="22" r="6" fill="#EF4444"/>
+  <circle cx="44" cy="22" r="6" fill="#F59E0B"/>
+  <circle cx="64" cy="22" r="6" fill="#10B981"/>
+  <text x="86" y="26" font-size="12.5" font-weight="600" fill="#94A3B8">sleeping-ta-sync — 실제 컴파일 및 멀티스레드 동기화 실행 출력 (clang -pthread ta_problem.c)</text>
+  <line x1="0" y1="42" x2="860" y2="42" stroke="#1E293B"/>
+  <text x="28" y="68" font-size="12.5" font-weight="700" fill="#38BDF8">$ cd sleeping-ta-sync &amp;&amp; make &amp;&amp; ./ta_problem</text>
+  <text x="28" y="92" font-size="12" fill="#E2E8F0">===== Sleeping TA Problem 시작 (학생 5명 / 의자 3개 / 프로그래밍 20초 / 교류 5초) =====</text>
+  <text x="28" y="110" font-size="12" fill="#E2E8F0">[TA] Sleeping state ......... (자는 중)</text>
+  <text x="28" y="128" font-size="12" fill="#E2E8F0">[TA] 깨어남! helping state 시작 (대기 의자: -1/3)</text>
+  <text x="28" y="146" font-size="12" fill="#E2E8F0">  [Student 1] Programming state ... (20초간 프로그래밍)</text>
+  <text x="28" y="164" font-size="12" fill="#E2E8F0">  [Student 2] Programming state ... (20초간 프로그래밍)</text>
+  <text x="28" y="182" font-size="12" fill="#E2E8F0">  [Student 3] Programming state ... (20초간 프로그래밍)</text>
+  <text x="28" y="200" font-size="12" fill="#E2E8F0">  [Student 4] Programming state ... (20초간 프로그래밍)</text>
+  <text x="28" y="218" font-size="12" fill="#E2E8F0">  [Student 5] Programming state ... (20초간 프로그래밍)</text>
+</svg>
